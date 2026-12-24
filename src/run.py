@@ -93,7 +93,7 @@ if mode == 'b':
         f.close()
 
         if parser_opt.verbose:
-            print(ciphered_text)
+            print(deciphered_text)
     else:
         print(deciphered_text)
 
